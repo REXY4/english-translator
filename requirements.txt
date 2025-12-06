@@ -1,0 +1,5 @@
+faster_whisper==1.2.1
+numpy==2.3.5
+scipy==1.16.3
+SoundCard==0.4.2
+sounddevice==0.5.3
